@@ -1,0 +1,24 @@
+{
+  "dataset_doi": "10.5281/zenodo.14968906",
+  "source_archive_sha256": "2ab9673a10b7dea3666b16d674b7082394a42d0ea65adce1480a17ba98e8b049",
+  "scans": {
+    "khmds-crown": {
+      "label": "KHMDS + 15-crown-5",
+      "microwave_frequency_ghz": 9.349444,
+      "source_member": "EPR/KHMDS/Nitrobenzene_10mM/Nitrobenzene_KHMDS_15Crown_1_1_1_molar_ratio/NB_Crown_KHMDS_THF_298K_20dB_01G_3scans",
+      "stored_points": 5200
+    },
+    "khmds-cryptand": {
+      "label": "KHMDS + [2.2.2] cryptand",
+      "microwave_frequency_ghz": 9.347906,
+      "source_member": "EPR/KHMDS/Nitrobenzene_10mM/Nitrobenzene_KHMDS_22Crypt_1_1_1_molar_ratio/25dB_01G_10scans",
+      "stored_points": 5200
+    },
+    "kotbu-cryptand": {
+      "label": "KOtBu + [2.2.2] cryptand",
+      "microwave_frequency_ghz": 9.349516,
+      "source_member": "EPR/KOtBu/Nitrobenzene_10mM/Nitrobenzene_KOtBu_222Crypt_1_1_1_molar_ratio/NB_Crypt_KtButOx_THF_298K_20dB_01G_1scan",
+      "stored_points": 5200
+    }
+  }
+}
