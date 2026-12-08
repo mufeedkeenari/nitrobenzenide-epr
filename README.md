@@ -36,3 +36,9 @@ These are three selected acquisitions. Neighboring field intervals share structu
 Daniel Reta and B. Shivaprasad Achary released the measurements as *EPR and NMR spectra upon reaction of nitrobenzene with Lewis bases*, Zenodo version 2, under CC BY 4.0. The CSVs contain the original derivative intensities in a 52 G region around the reference field. `data/sources.json` gives each Bruker acquisition path and the archive hash. The published fits are excluded from the analysis. [Dataset](https://doi.org/10.5281/zenodo.14968906) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Companion paper](https://doi.org/10.1021/acsomega.5c02989)
 
 To regenerate those tables, download `Nitrobenzene_EPR_NMR.zip` from the dataset record and run `python prepare_data.py Nitrobenzene_EPR_NMR.zip`.
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The three spectrum CSVs under `data/` contain measurements by Reta and Achary and retain their CC BY 4.0 license.
